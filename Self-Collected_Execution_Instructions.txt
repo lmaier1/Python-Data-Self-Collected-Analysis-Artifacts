@@ -1,0 +1,21 @@
+PERSONAL DATA VISUALIZATION - EXECUTION INSTRUCTIONS
+
+1. Open the GitHub repository and select Code > Codespaces > Create codespace on main.
+2. Open Terminal > New Terminal.
+3. Install the required Python libraries:
+
+   python -m pip install -r requirements.txt
+
+   If requirements.txt is not present, run:
+   python -m pip install datascience numpy matplotlib pandas jupyter ipykernel
+
+4. Install the Python and Jupyter extensions if prompted.
+5. Open Personal_data_vis.ipynb in the Codespaces file explorer.
+6. Click Select Kernel and choose the Python environment where the libraries were installed.
+7. Click Run All to execute the notebook and display the analysis and graphs.
+
+DATA FILE AND SETUP
+Keep lmaier_personal_data.csv in the same directory as the notebook. These instructions assume the notebook has been adapted for local execution: Google Drive mounting and Colab-specific directory commands have been removed, the CSV path points to the local file, and the column names used by the analysis match the dataset.
+
+VIEWING RESULTS
+GitHub can display saved notebook outputs directly. To reproduce the results, use Codespaces and follow the steps above.
